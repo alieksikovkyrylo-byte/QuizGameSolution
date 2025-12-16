@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizGameApp", "QuizGameSolution\QuizGameApp.csproj", "{5DCAFA47-BB3D-41AB-AC08-6AC23F334701}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuizGame.Tests", "QuizGame.Tests\QuizGame.Tests.csproj", "{190CF8E2-63EA-4E10-B0CA-1F9A638001B7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{235C0F8A-F94E-4521-93AF-8A344D1354F5}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		Dockerfile = Dockerfile
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DCAFA47-BB3D-41AB-AC08-6AC23F334701}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DCAFA47-BB3D-41AB-AC08-6AC23F334701}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DCAFA47-BB3D-41AB-AC08-6AC23F334701}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DCAFA47-BB3D-41AB-AC08-6AC23F334701}.Release|Any CPU.Build.0 = Release|Any CPU
+		{190CF8E2-63EA-4E10-B0CA-1F9A638001B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{190CF8E2-63EA-4E10-B0CA-1F9A638001B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{190CF8E2-63EA-4E10-B0CA-1F9A638001B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{190CF8E2-63EA-4E10-B0CA-1F9A638001B7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
